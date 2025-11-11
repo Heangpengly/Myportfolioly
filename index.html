@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <script src="/_sdk/element_sdk.js"></script>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      @view-transition {
+        navigation: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="nav-content">
+        <div class="logo">Portfolio</div>
+        <div class="hamburger" id="hamburger">
+          <span></span> <span></span> <span></span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1 id="hero-name">Heang PengLy</h1>
+        <h2 id="hero-title">Web Designer &amp; Developer</h2>
+        <p id="hero-description">
+          Creating beautiful, functional websites with modern design and clean
+          code. Passionate about crafting exceptional digital experiences.
+        </p>
+        <a href="#contact" class="cta-button">Contact Me</a>
+      </div>
+    </section>
+    <section id="about">
+      <h2 class="section-title" id="about-heading">About Me</h2>
+      <div class="about-content">
+        <div class="about-text" id="about-text">
+          I'm a creative web designer and developer with expertise in HTML, CSS,
+          and Adobe Creative Suite. I combine technical skills with artistic
+          vision to build websites that are not only functional but visually
+          stunning. With years of experience in the industry, I've helped
+          numerous clients bring their digital visions to life. My approach
+          focuses on clean code, responsive design, and user-centered
+          experiences that deliver results.
+        </div>
+        <div class="about-image">
+          <img
+            src="IMG_20250508_021704_576 (1).png"
+            alt="Profile photo of Heang PengLy"
+            loading="lazy"
+            width="800"
+            height="800"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h2 class="section-title" id="skills-heading">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon"
+            ><img
+              src="html.png"
+              alt="HTML5 logo"
+              loading="lazy"
+              width="64"
+              height="64"
+          /></span>
+          <h3>HTML5</h3>
+          <p>
+            Semantic markup, accessibility standards, and modern HTML5 features
+            for building solid web foundations.
+          </p>
+          <div class="skill-level">
+            <div
+              class="skill-progress"
+              style="width: 95%"
+              data-progress="95"
+            ></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon"
+            ><img
+              src="css.png"
+              alt="CSS3 logo"
+              loading="lazy"
+              width="64"
+              height="64"
+          /></span>
+          <h3>CSS3</h3>
+          <p>
+            Advanced styling, animations, flexbox, grid layouts, and responsive
+            design techniques for beautiful interfaces.
+          </p>
+          <div class="skill-level">
+            <div
+              class="skill-progress"
+              style="width: 90%"
+              data-progress="90"
+            ></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon"
+            ><img
+              src="Screenshot 2025-11-11 180913.png"
+              alt="Adobe Photoshop logo"
+              loading="lazy"
+              width="64"
+              height="64"
+          /></span>
+          <h3>Adobe Photoshop</h3>
+          <p>
+            Photo editing, image manipulation, digital painting, and creating
+            stunning visual graphics.
+          </p>
+          <div class="skill-level">
+            <div
+              class="skill-progress"
+              style="width: 92%"
+              data-progress="92"
+            ></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon"
+            ><img
+              src="ai.jpg"
+              alt="Adobe Illustrator logo"
+              loading="lazy"
+              width="64"
+              height="64"
+          /></span>
+          <h3>Adobe Illustrator</h3>
+          <p>
+            Vector graphics, logo design, illustrations, and creating scalable
+            artwork for any project.
+          </p>
+          <div class="skill-level">
+            <div
+              class="skill-progress"
+              style="width: 88%"
+              data-progress="88"
+            ></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon"
+            ><img
+              src="xd.png"
+              alt="Adobe XD logo"
+              loading="lazy"
+              width="64"
+              height="64"
+          /></span>
+          <h3>Adobe XD</h3>
+          <p>
+            UI/UX design, prototyping, wireframing, and creating interactive
+            user experiences.
+          </p>
+          <div class="skill-level">
+            <div
+              class="skill-progress"
+              style="width: 85%"
+              data-progress="85"
+            ></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon"
+            ><img
+              src="indesign.png"
+              alt="Adobe InDesign logo"
+              loading="lazy"
+              width="64"
+              height="64"
+          /></span>
+          <h3>Adobe InDesign</h3>
+          <p>
+            Layout design, print materials, brochures, magazines, and
+            professional publication design.
+          </p>
+          <div class="skill-level">
+            <div
+              class="skill-progress"
+              style="width: 83%"
+              data-progress="83"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <h2 class="section-title" id="contact-heading">Get In Touch</h2>
+      <div class="contact-content">
+        <p id="contact-description">
+          Have a project in mind? Let's work together to create something
+          amazing!
+        </p>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Your Email</label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Your Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="6"
+              placeholder="Tell me about your project..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="submit-button">Send Message</button>
+        </form>
+        <div class="success-notification" id="success-notification">
+          <span class="success-icon">✓</span>
+          <p>Thank you! Your message has been sent successfully.</p>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span
+              ><img
+                src="email.png"
+                alt="Email icon"
+                loading="lazy"
+                width="40"
+                height="40"
+            /></span>
+            <a href="mailto:heangpengly1234@gmail.com" id="email-link"
+              >heangpengly1234@gmail.com</a
+            >
+          </div>
+          <div class="contact-item">
+            <span
+              ><img
+                src="fb.png"
+                alt="Facebook icon"
+                loading="lazy"
+                width="40"
+                height="40"
+            /></span>
+            <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+          <div class="contact-item">
+            <span
+              ><img
+                src="tg.png"
+                alt="Telegram icon"
+                loading="lazy"
+                width="40"
+                height="40"
+            /></span>
+            <a href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <p>© 2024 Personal Portfolio. All rights reserved.</p>
+    </footer>
+  </body>
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+    const overlay = document.getElementById("mobile-overlay");
+
+    hamburger.addEventListener("click", () => {
+      // toggle hamburger icon
+      hamburger.classList.toggle("active");
+      // show/hide the mobile nav (full-screen dropdown on small devices)
+      navLinks.classList.toggle("active");
+      // show/hide overlay that dims the page
+      overlay.classList.toggle("active");
+      // prevent body scroll when nav is open
+      document.body.classList.toggle("nav-open");
+    });
+
+    overlay.addEventListener("click", () => {
+      hamburger.classList.remove("active");
+      navLinks.classList.remove("active");
+      overlay.classList.remove("active");
+      document.body.classList.remove("nav-open");
+    });
+
+    document.querySelectorAll("#nav-links a").forEach((link) => {
+      link.addEventListener("click", () => {
+        hamburger.classList.remove("active");
+        navLinks.classList.remove("active");
+        overlay.classList.remove("active");
+      });
+    });
+  </script>
+</html>
